@@ -118,6 +118,39 @@ done < "$CONFIG_FILE"
 
 log "Backup complete: $success successful, $failed failed"
 
-if (( failed > 0 || success == 0 )); then
+# Commit and push backups.
+git_failed=0
+
+if ! git -C "$BASE_DIR" add -- controllers/; then
+    log "ERROR: Git staging failed."
+    git_failed=1
+else
+    if ! git -C "$BASE_DIR" diff --cached --quiet; then
+        if git -C "$BASE_DIR" commit \
+            -m "WLED backup $(date '+%Y-%m-%d %H:%M:%S')" \
+            -- controllers/; then
+            log "SUCCESS: Backup changes committed."
+        else
+            log "ERROR: Git commit failed."
+            git_failed=1
+        fi
+    else
+        log "GIT: No backup changes to commit."
+    fi
+fi
+
+# Push even when no new changes exist, in case a previous push failed.
+if (( git_failed == 0 )); then
+    if git -C "$BASE_DIR" push origin main; then
+        log "SUCCESS: GitHub synchronization complete."
+    else
+        log "ERROR: GitHub push failed. Local backups retained."
+        git_failed=1
+    fi
+fi
+
+if (( failed > 0 || success == 0 || git_failed > 0 )); then
     exit 1
 fi
+
+exit 0
