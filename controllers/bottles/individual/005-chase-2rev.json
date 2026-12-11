@@ -1,0 +1,143 @@
+{
+  "bri": 130,
+  "mainseg": 1,
+  "n": "Chase 2rev",
+  "on": true,
+  "seg": [
+    {
+      "bri": 82,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          255,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 37,
+      "grp": 1,
+      "id": 0,
+      "ix": 128,
+      "m12": 0,
+      "mi": false,
+      "n": "",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 2,
+      "rev": false,
+      "sel": true,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 14,
+      "sx": 213
+    },
+    {
+      "bri": 83,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          4,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 37,
+      "grp": 1,
+      "id": 1,
+      "ix": 128,
+      "m12": 0,
+      "mi": false,
+      "n": "2",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 2,
+      "rev": true,
+      "sel": true,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 14,
+      "stop": 28,
+      "sx": 213
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}

@@ -1,0 +1,103 @@
+{
+  "bri": 20,
+  "bs": 0,
+  "mainseg": 0,
+  "n": "off",
+  "on": false,
+  "seg": [
+    {
+      "bm": 0,
+      "bri": 255,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          225,
+          175,
+          95
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 0,
+      "grp": 1,
+      "id": 0,
+      "ix": 163,
+      "lc": 1,
+      "m12": 0,
+      "mi": false,
+      "n": "",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": true,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 28,
+      "sx": 125
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}

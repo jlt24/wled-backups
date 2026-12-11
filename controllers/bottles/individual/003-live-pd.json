@@ -1,0 +1,91 @@
+{
+  "bri": 173,
+  "mainseg": 0,
+  "n": "Live PD",
+  "on": true,
+  "ql": "3",
+  "seg": [
+    {
+      "bri": 255,
+      "cct": 127,
+      "col": [
+        [
+          51,
+          255,
+          5
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 48,
+      "grp": 1,
+      "id": 0,
+      "ix": 40,
+      "mi": false,
+      "of": 0,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": true,
+      "spc": 0,
+      "start": 0,
+      "stop": 28,
+      "sx": 255
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}

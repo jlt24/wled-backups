@@ -1,0 +1,18 @@
+{
+  "n": "1",
+  "on": true,
+  "playlist": {
+    "dur": [
+      100
+    ],
+    "end": 0,
+    "ps": [
+      1
+    ],
+    "r": false,
+    "repeat": 0,
+    "transition": [
+      7
+    ]
+  }
+}

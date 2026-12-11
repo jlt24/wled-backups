@@ -1,0 +1,75 @@
+{
+  "bri": 102,
+  "mainseg": 0,
+  "n": "Sold yellow",
+  "on": true,
+  "seg": [
+    {
+      "bri": 255,
+      "col": [
+        [
+          255,
+          186,
+          25
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fx": 0,
+      "grp": 1,
+      "id": 0,
+      "ix": 163,
+      "mi": false,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": true,
+      "spc": 0,
+      "start": 0,
+      "stop": 28,
+      "sx": 125
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}
