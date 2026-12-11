@@ -1,0 +1,13 @@
+[Unit]
+Description=WLED Controller Backup to GitHub
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=jim
+Group=jim
+WorkingDirectory=/home/jim/scripts/wled-backups
+Environment=HOME=/home/jim
+ExecStart=/home/jim/scripts/wled-backups/backup.sh
+TimeoutStartSec=15min
