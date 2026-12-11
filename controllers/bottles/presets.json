@@ -1,0 +1,984 @@
+{
+  "0": {},
+  "1": {
+    "bri": 102,
+    "mainseg": 0,
+    "n": "Sold yellow",
+    "on": true,
+    "seg": [
+      {
+        "bri": 255,
+        "col": [
+          [
+            255,
+            186,
+            25
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "fx": 0,
+        "grp": 1,
+        "id": 0,
+        "ix": 163,
+        "mi": false,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 125
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "2": {
+    "n": "1",
+    "on": true,
+    "playlist": {
+      "dur": [
+        100
+      ],
+      "end": 0,
+      "ps": [
+        1
+      ],
+      "r": false,
+      "repeat": 0,
+      "transition": [
+        7
+      ]
+    }
+  },
+  "3": {
+    "bri": 173,
+    "mainseg": 0,
+    "n": "Live PD",
+    "on": true,
+    "ql": "3",
+    "seg": [
+      {
+        "bri": 255,
+        "cct": 127,
+        "col": [
+          [
+            51,
+            255,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 48,
+        "grp": 1,
+        "id": 0,
+        "ix": 40,
+        "mi": false,
+        "of": 0,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 255
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "4": {
+    "bri": 20,
+    "bs": 0,
+    "mainseg": 0,
+    "n": "off",
+    "on": false,
+    "seg": [
+      {
+        "bm": 0,
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            225,
+            175,
+            95
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 0,
+        "grp": 1,
+        "id": 0,
+        "ix": 163,
+        "lc": 1,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 125
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "5": {
+    "bri": 130,
+    "mainseg": 1,
+    "n": "Chase 2rev",
+    "on": true,
+    "seg": [
+      {
+        "bri": 82,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            255,
+            0,
+            13
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 37,
+        "grp": 1,
+        "id": 0,
+        "ix": 128,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 2,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 14,
+        "sx": 213
+      },
+      {
+        "bri": 83,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            4,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 37,
+        "grp": 1,
+        "id": 1,
+        "ix": 128,
+        "m12": 0,
+        "mi": false,
+        "n": "2",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 2,
+        "rev": true,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 14,
+        "stop": 28,
+        "sx": 213
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "6": {
+    "bri": 255,
+    "mainseg": 0,
+    "n": "Home Assistant Normal",
+    "on": true,
+    "seg": [
+      {
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            225,
+            175,
+            95
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 0,
+        "grp": 1,
+        "id": 0,
+        "ix": 163,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 125
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "7": {
+    "bri": 255,
+    "mainseg": 0,
+    "n": "chaserg",
+    "on": true,
+    "ql": "cr",
+    "seg": [
+      {
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            8,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 28,
+        "grp": 1,
+        "id": 0,
+        "ix": 128,
+        "m12": 0,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 4,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 107,
+        "sx": 128
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "8": {
+    "bri": 255,
+    "mainseg": 0,
+    "n": "ChaseRedGreen",
+    "on": true,
+    "seg": [
+      {
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            8,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 28,
+        "grp": 1,
+        "id": 0,
+        "ix": 128,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 4,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 128
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "9": {
+    "bri": 102,
+    "bs": 0,
+    "mainseg": 0,
+    "n": "Solid1",
+    "on": true,
+    "seg": [
+      {
+        "bm": 0,
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            255,
+            186,
+            25
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 0,
+        "grp": 1,
+        "id": 0,
+        "ix": 163,
+        "lc": 1,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 125
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  },
+  "99": {
+    "bri": 255,
+    "mainseg": 0,
+    "n": "Home Assistant Alarm",
+    "on": true,
+    "seg": [
+      {
+        "bri": 255,
+        "c1": 128,
+        "c2": 128,
+        "c3": 16,
+        "cct": 127,
+        "col": [
+          [
+            26,
+            176,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "frz": false,
+        "fx": 0,
+        "grp": 1,
+        "id": 0,
+        "ix": 128,
+        "m12": 0,
+        "mi": false,
+        "n": "",
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "of": 0,
+        "on": true,
+        "pal": 0,
+        "rev": false,
+        "sel": true,
+        "set": 0,
+        "si": 0,
+        "spc": 0,
+        "start": 0,
+        "stop": 28,
+        "sx": 128
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      },
+      {
+        "stop": 0
+      }
+    ],
+    "transition": 7
+  }
+}
