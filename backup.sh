@@ -22,6 +22,15 @@ if [[ ! -f "$CONFIG_FILE" ]]; then
     exit 1
 fi
 
+# Prevent automated backups from running on development branches.
+current_branch=$(git -C "$BASE_DIR" branch --show-current)
+
+if [[ "$current_branch" != "main" ]]; then
+    log "ERROR: Backup requires the main branch."
+    log "Current branch: ${current_branch:-detached HEAD}"
+    exit 1
+fi
+
 backup_controller() {
     local name="$1"
     local ip="$2"
@@ -90,6 +99,18 @@ backup_controller() {
     fi
 
     rm -f "$raw"
+
+    # Generate individual presets and the shareable index.
+    local export_result
+
+    if export_result=$("$BASE_DIR/export-presets.sh" "$dest/presets.json" 2>&1); then
+        log "EXPORT: $export_result"
+    else
+        log "ERROR: Individual preset export failed for $name."
+        log "$export_result"
+        return 1
+    fi
+
     return 0
 }
 

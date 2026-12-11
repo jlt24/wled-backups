@@ -1,0 +1,100 @@
+{
+  "bri": 200,
+  "mainseg": 0,
+  "n": "Bouncing Balls-DevMantle",
+  "on": true,
+  "seg": [
+    {
+      "bri": 255,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          225,
+          0,
+          19
+        ],
+        [
+          26,
+          31,
+          186
+        ],
+        [
+          184,
+          37,
+          153
+        ]
+      ],
+      "frz": false,
+      "fx": 91,
+      "grp": 1,
+      "id": 0,
+      "ix": 128,
+      "m12": 1,
+      "mi": false,
+      "n": "",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": true,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 74,
+      "sx": 128
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}

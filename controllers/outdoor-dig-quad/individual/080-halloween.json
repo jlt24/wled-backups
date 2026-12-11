@@ -1,0 +1,251 @@
+{
+  "bri": 233,
+  "bs": 0,
+  "mainseg": 0,
+  "n": "Halloween",
+  "on": true,
+  "ql": "80",
+  "seg": [
+    {
+      "bm": 0,
+      "bri": 219,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          255,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 82,
+      "grp": 1,
+      "id": 0,
+      "ix": 220,
+      "lc": 1,
+      "m12": 0,
+      "mi": false,
+      "n": "Halloween Eyes",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": true,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 168,
+      "sx": 80
+    },
+    {
+      "bm": 0,
+      "bri": 255,
+      "c1": 128,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          255,
+          255,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 57,
+      "grp": 1,
+      "id": 1,
+      "ix": 122,
+      "lc": 1,
+      "m12": 0,
+      "mi": false,
+      "n": "Halloween Flash",
+      "o1": false,
+      "o2": false,
+      "o3": false,
+      "of": 0,
+      "on": true,
+      "pal": 0,
+      "rev": false,
+      "sel": false,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 168,
+      "sx": 178
+    },
+    {
+      "bm": 0,
+      "bri": 88,
+      "c1": 4,
+      "c2": 128,
+      "c3": 16,
+      "cct": 127,
+      "col": [
+        [
+          255,
+          224,
+          160,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "frz": false,
+      "fx": 65,
+      "grp": 1,
+      "id": 2,
+      "ix": 243,
+      "lc": 1,
+      "m12": 0,
+      "mi": false,
+      "n": "Halloween Background",
+      "o1": true,
+      "o2": false,
+      "o3": true,
+      "of": 0,
+      "on": true,
+      "pal": 200,
+      "rev": false,
+      "sel": false,
+      "set": 0,
+      "si": 0,
+      "spc": 0,
+      "start": 0,
+      "stop": 168,
+      "sx": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    },
+    {
+      "stop": 0
+    }
+  ],
+  "transition": 7
+}

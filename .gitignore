@@ -3,3 +3,7 @@ controllers.conf
 *.tmp
 *.lock
 *.raw
+
+# Temporary individual preset export directories
+/controllers/*/.individual.*/
+/controllers/*/.individual-old.*/
