@@ -102,16 +102,71 @@ Restoring presets may replace the controller's existing presets.
 
 ## Security
 
-- Private GitHub repository
+- GitHub repository with preset-only backups
 - Dedicated repository-specific SSH deploy key
 - Controller addresses excluded from Git
 - No inbound network access required
-- Public preset sharing will use a separate repository
 
-## Roadmap
+## Preset Collection
 
-- Controller configuration backups
-- Backup health monitoring
-- Selective preset export utility
-- Public preset sharing repository
-- Documented disaster recovery procedure
+This repository also serves as a collection of WLED presets
+that others can download and adapt to their installations.
+
+Each controller has its own independent preset collection.
+
+### Outdoor Dig-Quad Hardware
+
+- Controller: QuinLED Dig-Quad v3
+- LED chipset: WS2805
+- LED voltage: 24V
+- LED count: 168
+- LED style: 30mm RGB+CCT pucks
+- White channels: Warm white and cool white
+- Configured current limit: 20A
+
+The outdoor collection includes holiday lighting effects,
+playlists, everyday lighting and accent lighting.
+
+### Compatibility
+
+Presets may require adjustments for different installations,
+particularly:
+
+- LED count
+- Segment boundaries
+- LED color order
+- RGB versus RGB+CCT hardware
+- WLED firmware versions
+- Playlist dependencies
+
+Back up your existing presets before importing any collection.
+Importing a complete presets.json may replace existing presets.
+
+## Installing the Automated Backup
+
+1. Clone this repository or create your own copy.
+2. Install the required dependencies.
+3. Create controllers.conf with your controller addresses.
+4. Configure GitHub SSH authentication with write access.
+5. Test backup.sh manually.
+6. Customize the systemd service for your username and path.
+7. Install the systemd service and timer.
+
+Example systemd installation:
+
+    sudo cp systemd/wled-backup.service /etc/systemd/system/
+    sudo cp systemd/wled-backup.timer /etc/systemd/system/
+    sudo systemctl daemon-reload
+    sudo systemctl start wled-backup.service
+    sudo systemctl enable --now wled-backup.timer
+
+## Project Scope
+
+This project intentionally backs up WLED presets and playlists
+only. Controller configurations and security credentials are
+not collected.
+
+## Future Enhancements
+
+- Optional backup failure notifications
+- Optional Home Assistant backup health monitoring
