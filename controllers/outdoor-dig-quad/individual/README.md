@@ -30,6 +30,8 @@ may need to be imported or remapped before use.
 | 43 | Christmas&#95;4 | Preset | — | [043-christmas-4.json](043-christmas-4.json) |
 | 44 | Christmas&#95;5  | Preset | — | [044-christmas-5.json](044-christmas-5.json) |
 | 45 | Christmas&#95;6 | Preset | — | [045-christmas-6.json](045-christmas-6.json) |
+| 46 | Christmas&#95;7 | Preset | — | [046-christmas-7.json](046-christmas-7.json) |
+| 47 | Christmas&#95;8 | Preset | — | [047-christmas-8.json](047-christmas-8.json) |
 | 50 | RWB1 | Preset | — | [050-rwb1.json](050-rwb1.json) |
 | 60 | Independence Day | Preset | — | [060-independence-day.json](060-independence-day.json) |
 | 61 | 4th July | Preset | — | [061-4th-july.json](061-4th-july.json) |
